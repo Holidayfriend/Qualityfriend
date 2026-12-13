@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** QualityFriend has been rebuilt and is now offered as a product. More at [holidayfriend.solutions](https://holidayfriend.solutions).
+
 # Qualityfriend - The simple quality tool – built by a hotelier for hoteliers.
 
 💡 Your digital assistant for small and family-run hotels – now open source!
